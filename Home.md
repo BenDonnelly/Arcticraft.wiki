@@ -4,3 +4,4 @@ Here you will find documentations and helping piece of texts for users of this m
 
 
 ### Development Wiki:
+[Temperature](https://github.com/BenDonnelly/Arcticraft/wiki/Temperature-System,-adding-new-elements.)
