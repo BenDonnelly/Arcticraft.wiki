@@ -6,6 +6,7 @@
 
 * **Step three: Register the component using** `Arcticraft.arcticraftInstance.tempHandler.addComponent(class);` **in the initialization code within the PlayerTickEvent**
 
+
 **Example**
 LightvalueHandler Class:
 [Code](http://pastebin.com/9KMkYMRK)
